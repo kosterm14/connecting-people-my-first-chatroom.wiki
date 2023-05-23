@@ -6,3 +6,8 @@ Opdracht: de huisstijl van een opdrachtgever implementeren op een bestaande chat
 
 Je leert in deze deeltaak kleine aanpassingen maken aan een realtime webapp. Daarna leer je de huisstijl van een opdrachtgever toe te passen op deze webapp. Als je tijd over hebt zijn er een aantal uitdagingen, je voegt dan functionaliteit toe aan de chatroom die je als basis krijgt.
 
+## Definition of done
+
+Deze opdracht is done als:
+
+[ ] - De chatroom staat live en is opgemaakt naar de huisstijl van een opdrachtgever.
