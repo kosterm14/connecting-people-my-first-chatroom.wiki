@@ -1,3 +1,7 @@
+* De opdracht
+* Doel van de opdracht
+* Definition of done
+
 ## De opdracht
 
 Opdracht: de huisstijl van een opdrachtgever implementeren op een bestaande chatroom.
