@@ -1,3 +1,6 @@
+* [Schets](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Ontwerpen#schets)
+* [Figma Ontwerp](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Ontwerpen#figma-ontwerp)
+
 ## Schets
 
 Ik begon met een snelle schets van een basis chatroom zodat ik een idee kon krijgen van de inhoud en opmaak.
@@ -5,7 +8,7 @@ Ik begon met een snelle schets van een basis chatroom zodat ik een idee kon krij
 <img src= "https://github.com/kosterm14/connecting-people-my-first-chatroom/assets/61830362/e93721d1-2cf7-4ea3-bcef-53fb4c31727c" width= 500px>
 
 
-## Figma ontwerp
+## Figma Ontwerp
 
 Hierna maakte ik een high-fidelity Figma ontwerp waarin ik gebruik maakte van de huisstijl van de opdrachtgever.
 
