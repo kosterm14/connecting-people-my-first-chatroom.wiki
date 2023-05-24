@@ -1,4 +1,4 @@
-* Visual Thinking Review (15/05)
+* [Visual Thinking Review (15/05)](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Testen#visual-thinking-review-1505)
 * Code/Design Review (26/05)
 
 ## Visual Thinking Review (15/05)
