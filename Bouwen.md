@@ -107,7 +107,7 @@ Hier worden de decoratieve hexagons gemaakt voor in de achtergrond van de chatro
     <section class="hexBig1"></section>
     <section class="hexBig2"></section>
 ```
-Er worden sections aangemaakt die beide een width van 300px krijgen en een height van 275px. Ik heb gebruik gemaakt van [clippy](https://bennettfeely.com/clippy/) om een clip-path te krijgen om zo een perfecte hexagon te krijgen. Deze heb ik de gele kleur gegeven uit de Viusal Thinking Styleguide.
+Er worden sections aangemaakt die beide een width van 300px krijgen en een height van 275px. Ik heb gebruik gemaakt van [clippy](https://bennettfeely.com/clippy/) om een clip-path te krijgen om zo een perfecte hexagon te krijgen. Deze heb ik de gele kleur gegeven uit de Visual Thinking Styleguide.
 
 ``` css
 .hexBig1, .hexBig2 {
