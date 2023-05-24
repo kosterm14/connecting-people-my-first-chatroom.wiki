@@ -1,1 +1,1 @@
-Ik heb gebruik gemaakt van adaptable.io om zo mijn socket.io website online te zetten. Deze is hier te vinden.
+Ik heb gebruik gemaakt van [adaptable.io](https://adaptable.io/) om zo mijn socket.io website online te zetten. Deze is hier te vinden.
