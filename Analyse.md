@@ -1,6 +1,6 @@
-* De opdracht
-* Doel van de opdracht
-* Definition of done
+* [De opdracht](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Analyse#de-opdracht)
+* [Doel van de opdracht](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Analyse#doel-van-de-opdracht)
+* [Definition of done](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Analyse#definition-of-done)
 
 ## De opdracht
 
