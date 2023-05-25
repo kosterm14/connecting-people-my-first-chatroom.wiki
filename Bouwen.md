@@ -1,6 +1,7 @@
 * [Socket.io](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Bouwen#socketio)
 * [Chatroom](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Bouwen#chatroom)
 * [Hexagons](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Bouwen#hexagons)
+* History
 
 ## Socket.io
 Ik begon door socket te installeren in de terminal met "npm install socket.io". Ik heb de onderstaande code van het voorbeeld dat Justus gaf in de les gekopieerd.
@@ -117,4 +118,24 @@ Er worden sections aangemaakt die beide een width van 300px krijgen en een heigh
   transform: rotate(90deg);
 
   background-color: var(--yellow);
+```
+
+## History
+De onderstaande code zorgt ervoor dat de messages van een user niet verwijderd worden zelfs als de user de pagina verlaat. Zo kunnen meerdere users samen chatten.
+
+<img src= "https://github.com/kosterm14/connecting-people-my-first-chatroom/assets/61830362/9297ed24-0931-48dc-a617-5ac9daa1fca8" width= 500px>
+
+``` js
+ioServer.on('connection', (client) => {
+  // Stuur de history
+  client.emit('history', history)
+
+  // Luister naar een message van een gebruiker
+  client.on('message', (message) => {
+    // Check de maximum lengte van de historie
+    while (history.length > historySize) {
+      history.shift()
+    }
+    // Voeg het toe aan de historie
+    history.push(`user ${client.id}: ` + message)
 ```
