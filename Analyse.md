@@ -14,4 +14,4 @@ Je leert in deze deeltaak kleine aanpassingen maken aan een realtime webapp. Daa
 
 Deze opdracht is done als:
 
-[ ] - De chatroom staat live en is opgemaakt naar de huisstijl van een opdrachtgever.
+- [ ] De chatroom staat live en is opgemaakt naar de huisstijl van een opdrachtgever.
