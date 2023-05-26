@@ -2,7 +2,7 @@
 * [Chatroom](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Bouwen#chatroom)
 * [Hexagons](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Bouwen#hexagons)
 * [History](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Bouwen#history)
-* States
+* [States](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Bouwen#states)
 
 ## Socket.io
 Ik begon door socket te installeren in de terminal met "npm install socket.io". Ik heb de onderstaande code van het voorbeeld dat Justus gaf in de les gekopieerd.
