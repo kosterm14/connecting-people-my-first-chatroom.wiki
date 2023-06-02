@@ -2,7 +2,7 @@
 * [Code/Design Review (26/05)](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Testen#codedesign-review-2605)
 
 ## Visual Thinking Review (15/05)
-Alle aanwezige mensen van Visual thinking gingen vandaag samen zitten om te werken aan de chatroom. Ik heb mijn Figma design hier laten zien aan mijn medestudenten en ik kreeg hier feedback waarmee ik mijn ontwerp heb verbeterd. Mijn eerste ontwerp was een beetje te overdreven en onpraktisch, denk hier aan 20 kleine hexagons in de achtergrond in een soort regenboog. Ik kreeg dit idee van Tobias. Hierna had ik dit gewijzigd naar 5 kleine links, 5 kleine rechts en 2 grote in het midden. Dit had ik in het uiteindelijke ontwerp verminderd naar 3 kleine aan beide kanten en 2 grote in het midden.
+Alle aanwezige mensen van Visual thinking gingen vandaag samen zitten om te werken aan de chatroom. Ik heb mijn Figma design hier laten zien aan mijn medestudenten en ik kreeg hier feedback waarmee ik mijn ontwerp heb verbeterd. Mijn eerste ontwerp was een beetje te overdreven en onpraktisch, denk hier aan 20 kleine hexagons in de achtergrond in een soort regenboog. Ik kreeg dit idee van Tobias. Hierna had ik dit gewijzigd naar 5 kleine links, 5 kleine rechts en 2 grote in het midden. Nadat ik van Youssra en Robin hoorde dat dit nog een beetje too much was heb ik dit in het uiteindelijke ontwerp verminderd naar 3 kleine aan beide kanten en 2 grote in het midden.
 
 ## Code/Design Review (26/05)
 Ik heb vandaag mijn chatroom laten zien aan mijn klasgenoten in een Code/Design review. De issues die hier uit kwamen staan [hier](https://github.com/kosterm14/connecting-people-my-first-chatroom/issues).
